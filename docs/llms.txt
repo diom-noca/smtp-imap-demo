@@ -1,0 +1,7 @@
+# SMTP and IMAP: update a message status and download the record
+
+A prompt builds a public page with three SMTP and IMAP messages, and a download when a status changes.
+
+Product: https://noca.ai/integrations/smtp-imap/
+Source: https://github.com/diom-noca/smtp-imap-demo
+Organization: https://noca.ai/llms.txt

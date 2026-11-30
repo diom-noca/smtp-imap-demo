@@ -1,0 +1,1 @@
+Create a public page that shows a SMTP and IMAP message list. Prefill three fictional messages for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live SMTP and IMAP account. No login.
